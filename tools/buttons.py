@@ -38,6 +38,6 @@ def button(file, text, icon, face, side, color):
         f'<path transform="translate({left + 33:.1f} 32)" fill="{color}" d="{path}"/></svg>\n', "utf-8")
 
 
-# 홈페이지는 노랑이다. 얼굴 사진의 바탕, 노란 우산과 같은 색으로 이어져서 가장 먼저 눈에 띈다
+# 화면에 이미 있는 색을 쓴다. 노랑은 얼굴 사진의 바탕과 우산, 초록은 냥이의 고글과 hello world 글자다
 button("homepage.svg", "홈페이지", HOUSE, "#ffc94d", "#dd9a1f", INK)
-button("repositories.svg", "저장소", FOLDER, "#6a4db3", "#46307f", "#fffaf0")
+button("repositories.svg", "저장소", FOLDER, "#8ee8ac", "#4fb377", INK)
