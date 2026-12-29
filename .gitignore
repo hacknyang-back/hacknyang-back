@@ -2,3 +2,5 @@ out/
 frames/
 node_modules/
 __pycache__/
+night/build/
+night/fonts/
