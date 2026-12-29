@@ -22,7 +22,8 @@ jobs:
       # 액션은 이름표가 아니라 커밋으로 고정한다. 이름표는 나중에 다른 코드를 가리킬 수 있다
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: 그림 도구 받기
-        run: python3 -m pip install --disable-pip-version-check --target "$RUNNER_TEMP/lib" --only-binary :all: pillow==12.0.0
+        run: |
+          python3 -m pip install --disable-pip-version-check --target "$RUNNER_TEMP/lib" --only-binary=:all: pillow==12.0.0
       - name: 릴리스를 읽어 그리기
         run: PYTHONPATH="$RUNNER_TEMP/lib" python3 tools/draw.py
         env:
