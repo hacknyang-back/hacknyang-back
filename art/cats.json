@@ -1,0 +1,21 @@
+{
+ "archon":   { "name": "아르콘",     "product": "멀티 에이전트 오케스트레이터", "repo": "Multi-Agent-Orchestrator-MAO" },
+ "neo":      { "name": "네오",       "product": "지식 센터",               "repo": null, "note": "비공개" },
+ "prompt":   { "name": "프롬프트",   "product": "리눅스 관리 센터",        "repo": "Linux-Administration-Center-LAC" },
+ "dock":     { "name": "독",         "product": "도커 관리 센터",          "repo": "Docker-Administration-Center-DAC" },
+ "cube":     { "name": "큐브",       "product": "쿠버네티스 관리 센터",    "repo": "Kubernetes-Administration-Center-KAC" },
+ "maestro":  { "name": "마에스트로", "product": "DB 운영 센터",            "repo": "Database-Orchestration-Center-DBOC" },
+ "aegis":    { "name": "이지스",     "product": "방화벽 관리 센터",        "repo": "Firewall-Administration-Center-FAC" },
+ "scout":    { "name": "스카우트",   "product": "칼리 보안 센터",          "repo": "Kali-Security-Center-KSC" },
+ "sentinel": { "name": "센티넬",     "product": "보안 관제 센터",          "repo": "Security-Operations-Center-SOC" },
+ "prism":    { "name": "프리즘",     "product": "보안 점검 센터",          "repo": "Security-Assessment-Center-SAC" },
+ "loupe":    { "name": "루페",       "product": "디지털 포렌식 센터",      "repo": "Data-Recovery-and-Digital-Forensics-Center-DFC" },
+ "trace":    { "name": "트레이스",   "product": "모바일 포렌식 센터",      "repo": "Mobile-Forensics-Center" },
+ "rescue":   { "name": "레스큐",     "product": "파일 복구 센터",          "repo": "File-Recovery-Center-FRC" },
+ "noah":     { "name": "노아",       "product": "재해 복구 센터",          "repo": "Disaster-Recovery-Center-DRC" },
+ "atlas":    { "name": "아틀라스",   "product": "IT 운영 센터",            "repo": "IT-Operations-Center-ITOC" },
+ "access":   { "name": "액세스",     "product": "터미널 접속 센터",        "repo": "Terminal-Access-Center-TAC" },
+ "vault":    { "name": "볼트",       "product": "비밀번호 금고 센터",      "repo": "Password-Vault-Center-PVC" },
+ "snap":     { "name": "스냅",       "product": "화면 캡처 센터",          "repo": "SCC" },
+ "flow":     { "name": "플로우",     "product": "업무 흐름도 센터",        "repo": "Workflow-Center" }
+}

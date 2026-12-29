@@ -1,0 +1,39 @@
+# 하루에 한 번, 또는 그림의 재료를 고쳤을 때, 릴리스를 읽어 첫 화면의 그림을 다시 만든다.
+# 만든 그림은 picture 브랜치에 둔다. 그 브랜치는 늘 커밋 하나로 덮어써서, 4MB짜리 그림이 날마다 쌓이지 않는다.
+name: 첫 화면 그림 만들기
+on:
+  schedule:
+    - cron: "40 21 * * *" # 한국 시간 오전 6시 40분
+  push:
+    branches: [main]
+    paths: ["art/**", "tools/draw.py", ".github/workflows/picture.yml"]
+  workflow_dispatch:
+permissions: {} # 기본은 아무 권한도 없음
+concurrency:
+  group: picture
+  cancel-in-progress: false
+jobs:
+  draw:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write # picture 브랜치에 그림을 올린다
+    steps:
+      # 액션은 이름표가 아니라 커밋으로 고정한다. 이름표는 나중에 다른 코드를 가리킬 수 있다
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: 그림 도구 받기
+        run: python3 -m pip install --disable-pip-version-check --target "$RUNNER_TEMP/lib" --only-binary :all: pillow==12.0.0
+      - name: 릴리스를 읽어 그리기
+        run: PYTHONPATH="$RUNNER_TEMP/lib" python3 tools/draw.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: picture 브랜치에 올리기
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan picture
+          git rm -rfq --cached .
+          mv out/office.webp out/office-still.webp out/releases.json .
+          git add -f office.webp office-still.webp releases.json
+          git commit -qm "첫 화면 그림"
+          git push --force origin picture
