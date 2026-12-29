@@ -1,0 +1,3 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><title>test</title><body style="margin:0;background:#000"><canvas id="c"></canvas>
+<script type="module">import { createRenderer } from './render.js'; const k = +(new URLSearchParams(location.search).get('k') || 2), c = document.getElementById('c'); c.width = 672 * k; c.height = 378 * k; const f = (n) => '/art/s-' + n + '.png';
+createRenderer(c, { stage: f('stage'), mask: f('mask'), glow: f('glow'), cat: f('cat'), info: f('cat-info'), taxi: f('taxi'), taxi1: f('taxi1'), people: f('people'), sign: f('sign') }).then((R) => { window.R = R; window.ready = 1; }, (e) => { window.err = String(e); });</script>

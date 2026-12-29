@@ -1,12 +1,7 @@
-# 하루에 한 번, 또는 그림의 재료를 고쳤을 때, 릴리스를 읽어 첫 화면의 그림을 다시 만든다.
-# 만든 그림은 picture 브랜치에 둔다. 그 브랜치는 늘 커밋 하나로 덮어써서, 4MB짜리 그림이 날마다 쌓이지 않는다.
-name: 첫 화면 그림 만들기
+# 냥이 사무실 그림을 만든다. v1.1.0부터 첫 화면에 쓰지 않아서, 날마다 돌던 예약을 떼고 손으로 돌릴 때만 만든다(docs/OFFICE.md).
+# 만든 그림은 picture 브랜치에 둔다. 그 브랜치는 늘 커밋 하나로 덮어써서, 4MB짜리 그림이 쌓이지 않는다.
+name: 사무실 그림 만들기
 on:
-  schedule:
-    - cron: "40 21 * * *" # 한국 시간 오전 6시 40분
-  push:
-    branches: [main]
-    paths: ["art/**", "tools/draw.py", ".github/workflows/picture.yml"]
   workflow_dispatch:
 permissions: {} # 기본은 아무 권한도 없음
 concurrency:
@@ -36,5 +31,5 @@ jobs:
           git rm -rfq --cached .
           mv out/office.webp out/office-still.webp out/releases.json .
           git add -f office.webp office-still.webp releases.json
-          git commit -qm "첫 화면 그림"
+          git commit -qm "사무실 그림"
           git push --force origin picture
