@@ -1,0 +1,49 @@
+{
+  "loop": false,
+  "preview": "preview.gif",
+  "total_duration_ms": 700,
+  "frames": [
+    {
+      "file": "finish_01.png",
+      "duration_ms": 70,
+      "phase": "낮게 착지"
+    },
+    {
+      "file": "finish_02.png",
+      "duration_ms": 60,
+      "phase": "우산을 앞으로 열기"
+    },
+    {
+      "file": "finish_03.png",
+      "duration_ms": 130,
+      "phase": "활짝 편 우산으로 가리기"
+    },
+    {
+      "file": "finish_04.png",
+      "duration_ms": 140,
+      "phase": "코트를 입으며 우산 올리기"
+    },
+    {
+      "file": "finish_05.png",
+      "duration_ms": 300,
+      "phase": "우산을 쓰고 바로 서기"
+    }
+  ],
+  "animation": "finish",
+  "canvas": {
+    "width": 180,
+    "height": 164
+  },
+  "origin": {
+    "x": 72,
+    "y": 155
+  },
+  "ground_y": 154,
+  "shared_entry": {
+    "animation": "slash",
+    "frame": "slash_06.png"
+  },
+  "events": {
+    "guard": "finish_03.png"
+  }
+}

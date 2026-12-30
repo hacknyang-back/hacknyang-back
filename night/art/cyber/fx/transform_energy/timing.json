@@ -1,0 +1,48 @@
+{
+  "animation": "transform_energy",
+  "canvas": {
+    "width": 160,
+    "height": 160
+  },
+  "origin": {
+    "x": 80,
+    "y": 80
+  },
+  "loop": false,
+  "preview": "preview.gif",
+  "total_duration_ms": 440,
+  "frames": [
+    {
+      "file": "transform_energy_01.png",
+      "duration_ms": 70
+    },
+    {
+      "file": "transform_energy_02.png",
+      "duration_ms": 60
+    },
+    {
+      "file": "transform_energy_03.png",
+      "duration_ms": 50
+    },
+    {
+      "file": "transform_energy_04.png",
+      "duration_ms": 40
+    },
+    {
+      "file": "transform_energy_05.png",
+      "duration_ms": 40
+    },
+    {
+      "file": "transform_energy_06.png",
+      "duration_ms": 40
+    },
+    {
+      "file": "transform_energy_07.png",
+      "duration_ms": 60
+    },
+    {
+      "file": "transform_energy_08.png",
+      "duration_ms": 80
+    }
+  ]
+}

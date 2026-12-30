@@ -1,0 +1,36 @@
+{
+  "animation": "shockwave",
+  "canvas": {
+    "width": 192,
+    "height": 64
+  },
+  "origin": {
+    "x": 96,
+    "y": 38
+  },
+  "loop": false,
+  "preview": "preview.gif",
+  "total_duration_ms": 280,
+  "frames": [
+    {
+      "file": "shockwave_01.png",
+      "duration_ms": 40
+    },
+    {
+      "file": "shockwave_02.png",
+      "duration_ms": 50
+    },
+    {
+      "file": "shockwave_03.png",
+      "duration_ms": 50
+    },
+    {
+      "file": "shockwave_04.png",
+      "duration_ms": 60
+    },
+    {
+      "file": "shockwave_05.png",
+      "duration_ms": 80
+    }
+  ]
+}

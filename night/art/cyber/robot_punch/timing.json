@@ -1,0 +1,57 @@
+{
+  "loop": false,
+  "preview": "preview.gif",
+  "total_duration_ms": 440,
+  "frames": [
+    {
+      "file": "robot_punch_01.png",
+      "duration_ms": 90,
+      "phase": "몸을 낮춰 준비",
+      "air_offset_px": 0
+    },
+    {
+      "file": "robot_punch_02.png",
+      "duration_ms": 160,
+      "phase": "주먹 들어 올리기",
+      "air_offset_px": 0
+    },
+    {
+      "file": "robot_punch_03.png",
+      "duration_ms": 60,
+      "phase": "왼쪽 아래 내리치기",
+      "air_offset_px": 0
+    },
+    {
+      "file": "robot_punch_04.png",
+      "duration_ms": 130,
+      "phase": "주먹 거두기",
+      "air_offset_px": 0
+    }
+  ],
+  "animation": "robot_punch",
+  "canvas": {
+    "width": 256,
+    "height": 256
+  },
+  "origin": {
+    "x": 136,
+    "y": 248
+  },
+  "ground_y": 247,
+  "facing": "left",
+  "events": {
+    "impact": {
+      "frame": "robot_punch_03.png",
+      "fist_center": {
+        "x": 28,
+        "y": 233
+      },
+      "body_center": {
+        "x": 144,
+        "y": 168
+      },
+      "horizontal_reach_px": 116,
+      "knuckle_bottom_y": 247
+    }
+  }
+}

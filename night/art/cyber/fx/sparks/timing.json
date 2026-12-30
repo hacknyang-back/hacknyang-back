@@ -1,0 +1,40 @@
+{
+  "animation": "sparks",
+  "canvas": {
+    "width": 160,
+    "height": 160
+  },
+  "origin": {
+    "x": 80,
+    "y": 80
+  },
+  "loop": false,
+  "preview": "preview.gif",
+  "total_duration_ms": 270,
+  "frames": [
+    {
+      "file": "sparks_01.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "sparks_02.png",
+      "duration_ms": 40
+    },
+    {
+      "file": "sparks_03.png",
+      "duration_ms": 40
+    },
+    {
+      "file": "sparks_04.png",
+      "duration_ms": 40
+    },
+    {
+      "file": "sparks_05.png",
+      "duration_ms": 50
+    },
+    {
+      "file": "sparks_06.png",
+      "duration_ms": 70
+    }
+  ]
+}

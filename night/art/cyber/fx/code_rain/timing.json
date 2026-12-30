@@ -1,0 +1,240 @@
+{
+  "animation": "code_rain",
+  "canvas": {
+    "width": 672,
+    "height": 378
+  },
+  "origin": {
+    "x": 0,
+    "y": 0
+  },
+  "loop": true,
+  "preview": "preview.gif",
+  "total_duration_ms": 1620,
+  "frames": [
+    {
+      "file": "code_rain_01.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_02.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_03.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_04.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_05.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_06.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_07.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_08.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_09.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_10.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_11.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_12.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_13.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_14.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_15.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_16.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_17.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_18.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_19.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_20.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_21.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_22.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_23.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_24.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_25.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_26.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_27.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_28.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_29.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_30.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_31.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_32.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_33.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_34.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_35.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_36.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_37.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_38.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_39.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_40.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_41.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_42.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_43.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_44.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_45.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_46.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_47.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_48.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_49.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_50.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_51.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_52.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_53.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "code_rain_54.png",
+      "duration_ms": 30
+    }
+  ],
+  "tile": {
+    "wrap_x": true,
+    "wrap_y": true
+  },
+  "font": {
+    "name": "GNU Unifont 14.0.01",
+    "license": "OFL-1.1"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "animation": "jump",
+  "loop": false,
+  "canvas": {
+    "width": 180,
+    "height": 164
+  },
+  "origin": {
+    "x": 72,
+    "y": 155
+  },
+  "ground_y": 154,
+  "total_duration_ms": 340,
+  "frames": [
+    {
+      "file": "jump_01.png",
+      "duration_ms": 50
+    },
+    {
+      "file": "jump_02.png",
+      "duration_ms": 60
+    },
+    {
+      "file": "jump_03.png",
+      "duration_ms": 100
+    },
+    {
+      "file": "jump_04.png",
+      "duration_ms": 130
+    }
+  ],
+  "transition": {
+    "animation": "slash",
+    "frame": "slash_01.png"
+  },
+  "shared_entry": {
+    "animation": "run",
+    "frame": "run_03.png"
+  }
+}
