@@ -1,0 +1,57 @@
+{
+  "animation": "explosion",
+  "canvas": {
+    "width": 256,
+    "height": 256
+  },
+  "origin": {
+    "x": 128,
+    "y": 225
+  },
+  "loop": false,
+  "preview": "preview.gif",
+  "total_duration_ms": 760,
+  "frames": [
+    {
+      "file": "explosion_01.png",
+      "duration_ms": 30
+    },
+    {
+      "file": "explosion_02.png",
+      "duration_ms": 40
+    },
+    {
+      "file": "explosion_03.png",
+      "duration_ms": 50
+    },
+    {
+      "file": "explosion_04.png",
+      "duration_ms": 60
+    },
+    {
+      "file": "explosion_05.png",
+      "duration_ms": 60
+    },
+    {
+      "file": "explosion_06.png",
+      "duration_ms": 70
+    },
+    {
+      "file": "explosion_07.png",
+      "duration_ms": 90
+    },
+    {
+      "file": "explosion_08.png",
+      "duration_ms": 100
+    },
+    {
+      "file": "explosion_09.png",
+      "duration_ms": 120
+    },
+    {
+      "file": "explosion_10.png",
+      "duration_ms": 140
+    }
+  ],
+  "ground_y": 225
+}

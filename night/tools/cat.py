@@ -92,8 +92,8 @@ def draw(head=0,tilt=0.,tl=0.,cable=0.,trail=0.,stand=True,near=None,far=None,bo
     B=only(bd)>.4; Hm=(only(h)>.4)&~B; U=(only(cn)>.4)&~B&~Hm; ca=cg&~B&~Hm&~U; rgb=np.where(ca[...,None],np.array([70,235,120],np.uint8),rgb); on=on|ca; r=rgb.astype(int)
     eye=Hm&(r[...,1]-r[...,0]>38)&(r[...,1]-r[...,2]>14)
     out=np.dstack([rgb,on*255]).astype(np.uint8); out[~on]=0; return out,np.dstack([eye*255+ca*128,U*255+Hm*128,on*255]).astype(np.uint8)
-# ---- 걸음: 몸이 간 거리로 발의 자리를 정한다. 그래서 디딘 발은 미끄러지지 않는다. 한 걸음 = 눈금 42칸, 1/24초에 5.5칸(종종걸음)
-SP=42; STEP=SP*6.; TOE=350; DS=15; V=5.5
+# ---- 걸음: 몸이 간 거리로 발의 자리를 정한다. 그래서 디딘 발은 미끄러지지 않는다. 한 걸음 = 눈금 42칸, 여섯 걸음에 가운데까지 온다
+SP=42; STEP=SP*6.; TOE=350; DS=15
 def foot(s,ground):  # s: 뒤꿈치가 닿은 뒤 지난 걸음 수(0~2)
     ease=lambda q:q*q*(3-2*q); E=1.06
     if s<E:
@@ -104,21 +104,21 @@ def walk(dist,rest=0.):  # dist: 앞발(먼 다리)이 닿은 때부터 간 거�
     s=(dist/SP)%2; w=math.pi*s; n=foot((s+1)%2,NEAR); n=tuple(a+(b-a)*rest for a,b in zip(n,REST)); f=s%1; k=1-rest
     bob=0 if rest>.5 else 2 if (f<.13 or f>.93) else 1 if (f<.30 or f>.82) else 0
     return dict(stand=False,near=n,far=foot(s%2,FARY),bob=bob,fl=.40*k+.08*math.cos(w*2+.6)*k,sway=-6*math.cos(w)*k,push=12-12*math.cos(w),tl=10*math.sin(w)*k,cable=w*1.,trail=1.35*k,hd=-6,tilt=-3.*k)
-T,TK=10,24; STOP,GO=67,173; X0=-34; IN=334-X0
+# 10초의 끝(9.38초)에 왼쪽(82)에서 걷기 시작해 이음새를 지나 1.3초에 가운데(334)에 선다. 그 사이는 액션이라 이 냥이가 보이지 않는다
+T,TK=10,24; STOP=31; N=46; X0,X1=82,334; D=X1-X0; GO=T*TK+STOP-N; V=(D-20)/(N-8); EASE={1:1,2:3,3:6,4:10}
 # 머리: 0 앞, 1 뒤(왼쪽), 2 이쪽, 3 위
-LOOK=[(0,0),(3.04,2),(3.17,1),(4.0,2),(4.15,0),(4.6,2),(5.38,3),(6.72,2),(7.0,0)]
+LOOK=[(0,0),(1.5,3),(3.42,2),(3.46,0),(3.62,2)]
 def ticks():
     out=[]
     for i in range(T*TK):
-        t=i/TK
-        if i<STOP:
-            left=STOP-i; back={1:1,2:3,3:6,4:10}.get(left) or 10+round((left-4)*V); d=IN-back; out.append((X0+d,walk(DS-back,{1:.92,2:.72,3:.46,4:.2}.get(left,0.))))
-        elif i>=GO:
-            k=i-GO+1; go={1:1,2:3,3:6,4:10}.get(k) or 10+round((k-4)*V); out.append((334+go,walk(DS+go,{1:.85,2:.62,3:.36,4:.14}.get(k,0.))))
-        else:
-            h=[v for a,v in LOOK if t>=a-1e-6][-1]; tilt=0. if h!=3 else (3. if t<5.45 or t>6.64 else 6.)
-            k=i-STOP; e=max(0.,1-k/9) if k<9 else 0.; w=math.pi*2*((k//8)%8)/8
-            out.append((334,dict(head=h,tilt=tilt,tl=7*math.sin(w),cable=w,trail=round(1.3*e*e,2),fl=round(.36*e*e*math.cos(k*.5),2),hd=-5 if (k<4 or t>=7.0) and h==0 else 0)))
+        t=i/TK; k=(i-GO)%(T*TK)+1                       # 걷기 시작한 뒤의 칸 수
+        if k<N:
+            left=N-k; go=EASE.get(k) or (D-EASE[left] if left in EASE else 10+round((k-4)*V)); rest={1:.85,2:.62,3:.36,4:.14}.get(k,0.) or {1:.92,2:.72,3:.46,4:.2}.get(left,0.); out.append((X0+go,walk(DS+go,rest)))
+        elif STOP<=i+1<=3.95*TK:
+            h=[v for a,v in LOOK if t>=a-1e-6][-1]; tilt=0. if h!=3 else (3. if t<1.58 else 6.)
+            k=i+1-STOP; e=max(0.,1-k/9) if k<9 else 0.; w=math.pi*2*((k//6)%8)/8
+            out.append((X1,dict(head=h,tilt=tilt,tl=7*math.sin(w),cable=w,trail=round(1.3*e*e,2),fl=round(.36*e*e*math.cos(k*.5),2),hd=-5 if k<4 and h==0 else 0)))
+        else: w=math.pi*2*((i//6)%8)/8; out.append((X0,dict(head=0,tl=7*math.sin(w),cable=w)))
     return out
 def job(p): return draw(**p)
 if __name__=='__main__':

@@ -1,0 +1,30 @@
+{
+  "loop": false,
+  "preview": "preview.gif",
+  "total_duration_ms": 200,
+  "frames": [
+    {
+      "file": "robot_hit_01.png",
+      "duration_ms": 90,
+      "phase": "피격 정지",
+      "air_offset_px": 0
+    },
+    {
+      "file": "robot_hit_02.png",
+      "duration_ms": 110,
+      "phase": "피격 정지 유지",
+      "air_offset_px": 0
+    }
+  ],
+  "animation": "robot_hit",
+  "canvas": {
+    "width": 256,
+    "height": 256
+  },
+  "origin": {
+    "x": 136,
+    "y": 248
+  },
+  "ground_y": 247,
+  "facing": "left"
+}

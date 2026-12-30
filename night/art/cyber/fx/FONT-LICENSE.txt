@@ -1,0 +1,7 @@
+글꼴  GNU Unifont 14.0.01
+사용처  code_rain의 1비트 글리프 렌더링
+적용 라이선스  SIL Open Font License 1.1 (OFL-1.1)
+글꼴 자체는 OFL-1.1과 GNU GPL 2.0 이상(GNU Font Embedding Exception 포함)으로 이중 라이선스됩니다.
+이 묶음에는 글꼴 파일을 포함하지 않았습니다.
+글꼴 프로젝트  https://unifoundry.com/unifont/
+라이선스 전문  https://openfontlicense.org/open-font-license-official-text/

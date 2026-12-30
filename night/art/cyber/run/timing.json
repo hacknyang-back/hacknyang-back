@@ -1,0 +1,40 @@
+{
+  "animation": "run",
+  "loop": true,
+  "canvas": {
+    "width": 180,
+    "height": 164
+  },
+  "origin": {
+    "x": 72,
+    "y": 155
+  },
+  "ground_y": 154,
+  "cycle_duration_ms": 380,
+  "frames": [
+    {
+      "file": "run_01.png",
+      "duration_ms": 70
+    },
+    {
+      "file": "run_02.png",
+      "duration_ms": 60
+    },
+    {
+      "file": "run_03.png",
+      "duration_ms": 60
+    },
+    {
+      "file": "run_04.png",
+      "duration_ms": 70
+    },
+    {
+      "file": "run_05.png",
+      "duration_ms": 60
+    },
+    {
+      "file": "run_06.png",
+      "duration_ms": 60
+    }
+  ]
+}

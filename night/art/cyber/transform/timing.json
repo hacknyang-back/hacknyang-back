@@ -1,0 +1,36 @@
+{
+  "animation": "transform",
+  "loop": false,
+  "canvas": {
+    "width": 180,
+    "height": 164
+  },
+  "origin": {
+    "x": 72,
+    "y": 155
+  },
+  "ground_y": 154,
+  "total_duration_ms": 450,
+  "frames": [
+    {
+      "file": "transform_01.png",
+      "duration_ms": 180
+    },
+    {
+      "file": "transform_02.png",
+      "duration_ms": 100
+    },
+    {
+      "file": "transform_03.png",
+      "duration_ms": 110
+    },
+    {
+      "file": "transform_04.png",
+      "duration_ms": 60
+    }
+  ],
+  "transition": {
+    "animation": "run",
+    "frame": "run_03.png"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "loop": false,
+  "preview": "preview.gif",
+  "total_duration_ms": 430,
+  "frames": [
+    {
+      "file": "robot_land_01.png",
+      "duration_ms": 70,
+      "phase": "낙하",
+      "air_offset_px": 10
+    },
+    {
+      "file": "robot_land_02.png",
+      "duration_ms": 100,
+      "phase": "깊게 착지",
+      "air_offset_px": 0
+    },
+    {
+      "file": "robot_land_03.png",
+      "duration_ms": 100,
+      "phase": "일어나기",
+      "air_offset_px": 0
+    },
+    {
+      "file": "robot_land_04.png",
+      "duration_ms": 160,
+      "phase": "준비 자세",
+      "air_offset_px": 0
+    }
+  ],
+  "animation": "robot_land",
+  "canvas": {
+    "width": 256,
+    "height": 256
+  },
+  "origin": {
+    "x": 136,
+    "y": 248
+  },
+  "ground_y": 247,
+  "facing": "left",
+  "events": {
+    "ground_contact": "robot_land_02.png"
+  }
+}
